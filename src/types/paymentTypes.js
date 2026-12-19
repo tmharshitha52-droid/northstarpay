@@ -1,0 +1,5 @@
+export const PAYMENT_STATUS_IDLE = 'idle'
+export const PAYMENT_STATUS_PROCESSING = 'processing'
+export const PAYMENT_STATUS_SUCCESS = 'success'
+export const PAYMENT_STATUS_FAILED = 'failed'
+export const PAYMENT_STATUS_TIMEOUT = 'timeout'

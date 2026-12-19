@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build and test output
+dist/
+dist-ssr/
+build/
+coverage/
+
+# Vercel local project settings
+.vercel/
+
+# Local environment files (keep the example template)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Temporary and editor swap files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE settings
+.vscode/
+.idea/
+.vs/
+.fleet/
+.history/
+*.suo
+*.user
+*.sln.docstates
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
